@@ -1,7 +1,7 @@
 vless://e4563927-c72e-4839-a668-afaf4fda4fb9@194.58.223.99:8443?authority=&encryption=none&fp=chrome&pbk=i6hcBfUzKo0I5PBx8neRos8UsBGCHZXuKb3gBzOfPDY&security=reality&serviceName=&sid=2f48f89cfb0c&sni=beta.www.cloudflare.com&spx=%2F1318aed8e22e579&support-x25519mlkem768=true&type=grpc#%F0%9F%87%BA%F0%9F%87%B8%205G-YT
 
-vless://e461734d-5d2b-4b3b-b2cd-dffd5d355e9b@138.16.153.215:55475?authority=&encryption=none&fp=edge&pbk=k_WVXso-fGO9mpCCC6ghDClVs0nM5KLk9SAohiDm6gc&security=reality&serviceName=&sid=3e&sni=vk.design&spx=%2Fd007261877ae8b9&support-x25519mlkem768=true&type=grpc#%F0%9F%87%A8%F0%9F%87%A6%20Mobile-ROUTER
-vless://e461734d-5d2b-4b3b-b2cd-dffd5d355e9b@138.16.153.215:442?authority=&encryption=none&fp=chrome&pbk=mqdgJ-GtsQG8GmbPOOqer0OrFGt-ZLPf1CaYEOlmcD4&security=reality&serviceName=&sid=8e1d60&sni=urchin.com&spx=%2Ffe7f9f7e8e18316&support-x25519mlkem768=true&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%205G%F0%9F%9B%9C-ROUTER
+vless://e461734d-5d2b-4b3b-b2cd-dffd5d355e9b@138.16.153.215:55475?authority=&encryption=none&fp=chrome&pbk=mpvcAU_DbUV7IIPRmT_j7xl1uzhrH0hg6QhITfI6ERU&security=reality&serviceName=&sid=e5c7a984b323&sni=cloud.mail.ru&spx=%2F1c13e12e8d61fd8&support-x25519mlkem768=true&type=grpc#%F0%9F%87%A8%F0%9F%87%A6%20Mobile-ROUTER
+vless://e461734d-5d2b-4b3b-b2cd-dffd5d355e9b@138.16.153.215:8440?authority=&encryption=none&fp=chrome&pbk=P8DuCrPVoBT5Cz9Lem6w7_Nc155mfmGnLTRojBrLDzE&security=reality&serviceName=&sid=79cd24b43ff5677e&sni=www.servermall.ru&spx=%2F4312af3e0a54f82&support-x25519mlkem768=true&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%205G-ROUTER
 
 
 vless://c126875a-0996-434c-aad1-355032206bf1@91.184.240.89:2577?authority=&encryption=none&fp=chrome&pbk=KST5PnF24eXO11N-d69x429Qg-_58KAit5gtfNJQUw4&security=reality&serviceName=&sid=ea94f6&sni=api.vk.com&spx=%2Fdecc9cd8b55faf4&support-x25519mlkem768=true&type=grpc#%F0%9F%87%B8%F0%9F%87%AA%20Wi-Fi-%E2%9C%88%EF%B8%8FGemini
