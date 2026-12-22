@@ -1,103 +1,207 @@
 #hide-settings: 1
 #profile-title: ✅🍉☎️✅
 #providerid: 2p7tqgf9
+
 [
   {
-    "remarks": "↔️ Автовыбор",
+    "remarks": "↔️ Автовыбор — DE Mobile",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "hosts": {
+        "domain:googleapis.cn": "googleapis.com",
+        "dot.pub": [
+          "1.12.12.12",
+          "120.53.53.53"
+        ],
+        "dns.alidns.com": [
+          "223.5.5.5",
+          "223.6.6.6",
+          "2400:3200::1",
+          "2400:3200:baba::1"
+        ],
+        "one.one.one.one": [
+          "1.1.1.1",
+          "1.0.0.1",
+          "2606:4700:4700::1111",
+          "2606:4700:4700::1001"
+        ],
+        "dns.cloudflare.com": [
+          "104.16.132.229",
+          "104.16.133.229",
+          "2606:4700::6810:84e5",
+          "2606:4700::6810:85e5"
+        ],
+        "cloudflare-dns.com": [
+          "104.16.248.249",
+          "104.16.249.249",
+          "2606:4700::6810:f8f9",
+          "2606:4700::6810:f9f9"
+        ],
+        "dns.google": [
+          "8.8.8.8",
+          "8.8.4.4",
+          "2001:4860:4860::8888",
+          "2001:4860:4860::8844"
+        ],
+        "dns.quad9.net": [
+          "9.9.9.9",
+          "149.112.112.112",
+          "2620:fe::fe",
+          "2620:fe::9"
+        ],
+        "common.dot.dns.yandex.net": [
+          "77.88.8.8",
+          "77.88.8.1",
+          "2a02:6b8::feed:0ff",
+          "2a02:6b8:0:1::feed:0ff"
+        ]
+      },
+      "servers": [
+        "8.8.8.8"
+      ]
+    },
     "inbounds": [
       {
-        "tag": "socks-in",
-        "port": 10808,
         "listen": "127.0.0.1",
+        "port": 10808,
         "protocol": "socks",
         "settings": {
+          "allowTransparent": false,
+          "auth": "noauth",
           "udp": true
-        }
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "metadataOnly": false,
+          "routeOnly": false
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {},
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "metadataOnly": false,
+          "routeOnly": false
+        },
+        "tag": "http"
       }
     ],
     "outbounds": [
       {
-        "tag": "auto-ROUTER",
-        "protocol": "vless",
+        "tag": "auto-de-87",
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vmess",
         "settings": {
           "vnext": [
             {
-              "address": "138.16.153.215",
-              "port": 5757,
+              "address": "renderer-stream-2-87.mirra.now",
+              "port": 443,
               "users": [
                 {
-                  "id": "e461734d-5d2b-4b3b-b2cd-dffd5d355e9b",
-                  "flow": "",
-                  "encryption": "none"
+                  "alterId": 0,
+                  "id": "132f381b-c5e3-4c23-b24f-2c2e63d884f7",
+                  "level": 8,
+                  "security": "auto"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "grpcSettings": {
-            "serviceName": "",
-            "authority": "",
-            "multiMode": false
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "alpn": [
+              "h2"
+            ],
+            "fingerprint": "firefox",
+            "serverName": "renderer-stream-2-87.mirra.now",
+            "show": false
           },
-          "realitySettings": {
-            "publicKey": "aq0vJ7_fO2xWcchAzeDOckgkyIfmITSkbXltN53cJA8",
-            "fingerprint": "chrome",
-            "serverName": "s28891.cdn.ngenix.net",
-            "shortId": "5a",
-            "spiderX": "/e417cf9d4e08f7f",
-            "mldsa65Verify": ""
+          "wsSettings": {
+            "headers": {
+              "Host": "renderer-stream-2-87.mirra.now"
+            },
+            "path": "/api/v1/gpu-stream/o36ecn2aja/socket"
           }
         }
       },
       {
-        "tag": "auto-internet",
-        "protocol": "vless",
+        "tag": "auto-de-121",
+        "mux": {
+          "concurrency": -1,
+          "enabled": false
+        },
+        "protocol": "vmess",
         "settings": {
           "vnext": [
             {
-              "address": "193.233.88.96",
-              "port": 5577,
+              "address": "renderer-stream-2-121.mirra.now",
+              "port": 443,
               "users": [
                 {
-                  "id": "6507df02-6c3d-4808-92bd-5e1c91d90d1e",
-                  "flow": "",
-                  "encryption": "none"
+                  "alterId": 0,
+                  "id": "725248ca-dd24-48fe-b448-39eb85a2a017",
+                  "level": 8,
+                  "security": "auto"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "grpcSettings": {
-            "serviceName": "",
-            "authority": "",
-            "multiMode": false
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "alpn": [
+              "h2"
+            ],
+            "fingerprint": "firefox",
+            "serverName": "renderer-stream-2-121.mirra.now",
+            "show": false
           },
-          "realitySettings": {
-            "publicKey": "GcqFEYWHobEQvJUW3CzG-6gd3-veYN7OXzw3zNS2kCw",
-            "fingerprint": "chrome",
-            "serverName": "s28891.cdn.ngenix.net",
-            "shortId": "18",
-            "spiderX": "/98385ecf6938e25",
-            "mldsa65Verify": ""
-          },
-          "finalmask": {
-            "tcp": []
+          "wsSettings": {
+            "headers": {
+              "Host": "renderer-stream-2-121.mirra.now"
+            },
+            "path": "/api/v1/gpu-stream/socket"
           }
         }
       },
       {
-        "tag": "direct",
-        "protocol": "freedom"
+        "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIP"
+        },
+        "tag": "direct"
       },
       {
-        "tag": "block",
-        "protocol": "blackhole"
+        "protocol": "blackhole",
+        "settings": {
+          "response": {
+            "type": "http"
+          }
+        },
+        "tag": "block"
       }
     ],
     "burstObservatory": {
@@ -127,6 +231,22 @@
       "rules": [
         {
           "type": "field",
+          "ip": [
+            "223.5.5.5"
+          ],
+          "port": "53",
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "8.8.8.8"
+          ],
+          "port": "53",
+          "balancerTag": "auto-balancer"
+        },
+        {
+          "type": "field",
           "network": "tcp,udp",
           "balancerTag": "auto-balancer"
         }
@@ -134,7 +254,6 @@
     }
   }
 ]
-
 
 
 vless://e461734d-5d2b-4b3b-b2cd-dffd5d355e9b@138.16.153.215:5757?authority=&encryption=none&fp=chrome&pbk=aq0vJ7_fO2xWcchAzeDOckgkyIfmITSkbXltN53cJA8&security=reality&serviceName=&sid=b103b41e81&sni=servermall.ru&spx=%2Fe417cf9d4e08f7f&support-x25519mlkem768=true&type=grpc#%F0%9F%87%B8%F0%9F%87%AA-%E2%9C%88%EF%B8%8FGemini
